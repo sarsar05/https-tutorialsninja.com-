@@ -30,7 +30,7 @@ test.describe('Login Saribekya Account', () => {
   });
 
   test('Session persists after page refresh', async ({ page }) => {
-    await loginPage.login('saribekyan.sts@gmail.com', 'qqww1212');
+    await loginPage.login('saribekya.sts@gmail.com', 'qqww1212');
     await loginPage.expectAccountPage();
 
     await page.reload();
